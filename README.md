@@ -49,29 +49,25 @@ This process continues until the puzzle is solved or no solution is possible.
 
 ```text
 SE307-09-Sudoku-Solver-and-Validator/
+SE307-09-Sudoku-Solver-and-Validator/
 │
 ├── main.py
 ├── puzzle.txt
 ├── puzzles/
 │   ├── puzzle1.txt
-│   ├── puzzle2.txt
-│   ├── puzzle3.txt
-│   ├── puzzle4.txt
-│   ├── puzzle5.txt
-│   ├── puzzle6.txt
-│   ├── puzzle7.txt
-│   ├── puzzle8.txt
-│   ├── puzzle9.txt
+│   ├── ...
 │   └── puzzle10.txt
 │
-├── README.md
-└── project.ipynb
+├── notebooks/
+│   └── project.ipynb
+│
+└── README.md
 ```
 - `main.py`: Contains the Sudoku validation and solving functions.
 - `puzzle.txt`: Contains the main Sudoku puzzle used for demonstration.
 - `puzzles/`: Contains 10 Sudoku puzzle files used for testing.
 - `README.md`: Contains the project documentation.
-- `project.ipynb`: Contains the project notebook, including implementation, demonstration, and testing.
+- project.ipynb: Contains the project notebook, including implementation, demonstration, and testing.
   
 ## Installation and Usage
 
