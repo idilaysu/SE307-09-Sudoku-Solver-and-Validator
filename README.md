@@ -78,9 +78,9 @@ Sudoku_Project/
 5. Open the terminal.
 6. Run the program using the following command:
    
-
 ```bash
 python main.py
+```
 
 The program will display the original Sudoku, check its validity, solve it, and test the 10 Sudoku puzzles.
 
