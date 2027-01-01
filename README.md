@@ -5,6 +5,7 @@ Name: İdil Aysu
 Student Number: 230201069
 GitHub Username: idilaysu
 Course: SE307
+Topic Code: SE307-09
 Project Type: Individual
 
 ## Project Description
@@ -57,14 +58,20 @@ Sudoku_Project/
 │
 └── README.md
 ```
+- `main.py`: Contains the Sudoku validation and solving functions.
+- `puzzle.txt`: Contains the main Sudoku puzzle used for demonstration.
+- `puzzles/`: Contains 10 Sudoku puzzle files used for testing.
+- `README.md`: Contains the project documentation.
 
 ## Installation and Usage
 
 1. Make sure Python is installed on your computer.
-2. Download or clone the project.
-3. Open the project folder in VS Code.
-4. Open the terminal.
-5. Run the program using the following command:
+2. Python 3.15 or a compatible version is required.
+3. Download or clone the project.
+4. Open the project folder in VS Code.
+5. Open the terminal.
+6. Run the program using the following command:
+   
 
 ```bash
 python main.py
@@ -72,13 +79,21 @@ python main.py
 
 The program will display the original Sudoku, check its validity, solve it, and test the 10 Sudoku puzzles.
 
+## Tools and External Resources
+
+- Python was used for implementation.
+- No external Python libraries were required.
+- ChatGPT was used as a supporting tool during development and testing.
+
 ## Test Results
 
 The program was tested with 10 different Sudoku puzzles.
 
 All 10 puzzles were solved successfully.
 
-The solving time for each puzzle is displayed below:
+Solving times may vary between runs.
+
+The solving time for each puzzle is displayed below: 
 
 | Puzzle | Solving Time (seconds) |
 |--------|------------------------|
@@ -92,6 +107,7 @@ The solving time for each puzzle is displayed below:
 | 8 | 0.000268 |
 | 9 | 0.000141 |
 | 10 | 0.000030 |
+
 
 ## Contribution
 
