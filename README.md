@@ -63,6 +63,7 @@ SE307-09-Sudoku-Solver-and-Validator/
 │   └── puzzle10.txt
 │
 └── README.md
+└── project.ipynb
 ```
 - `main.py`: Contains the Sudoku validation and solving functions.
 - `puzzle.txt`: Contains the main Sudoku puzzle used for demonstration.
