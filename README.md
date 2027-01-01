@@ -81,7 +81,6 @@ Sudoku_Project/
 
 ```bash
 python main.py
-```
 
 The program will display the original Sudoku, check its validity, solve it, and test the 10 Sudoku puzzles.
 
