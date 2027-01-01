@@ -49,7 +49,6 @@ This process continues until the puzzle is solved or no solution is possible.
 
 ```text
 SE307-09-Sudoku-Solver-and-Validator/
-SE307-09-Sudoku-Solver-and-Validator/
 │
 ├── main.py
 ├── puzzle.txt
