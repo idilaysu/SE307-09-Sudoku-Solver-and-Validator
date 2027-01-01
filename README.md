@@ -2,12 +2,17 @@
 
 ## Author
 
--Name: İdil Aysu
--Student Number: 230201069
--GitHub Username: idilaysu
--Course: SE307
--Topic Code: SE307-09
--Project Type: Individual
+Name: İdil Aysu
+
+Student Number: 230201069
+
+GitHub Username: idilaysu
+
+Course: SE307
+
+Topic Code: SE307-09
+
+Project Type: Individual
 
 ## Project Description
 
