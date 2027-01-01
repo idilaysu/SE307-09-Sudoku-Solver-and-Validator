@@ -41,6 +41,8 @@ If a number is valid, the program places it and continues with the next empty ce
 
 If a number leads to an incorrect solution, the program removes it and tries another number.
 
+The solve() function calls itself recursively to solve the next empty cell.
+
 This process continues until the puzzle is solved or no solution is possible.
 
 ## Project Structure
