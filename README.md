@@ -46,7 +46,7 @@ This process continues until the puzzle is solved or no solution is possible.
 ## Project Structure
 
 ```text
-Sudoku_Project/
+SE307-09-Sudoku-Solver-and-Validator/
 │
 ├── main.py
 ├── puzzle.txt
