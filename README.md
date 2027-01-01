@@ -69,7 +69,8 @@ SE307-09-Sudoku-Solver-and-Validator/
 - `puzzle.txt`: Contains the main Sudoku puzzle used for demonstration.
 - `puzzles/`: Contains 10 Sudoku puzzle files used for testing.
 - `README.md`: Contains the project documentation.
-
+- `project.ipynb`: Contains the project notebook, including implementation, demonstration, and testing.
+  
 ## Installation and Usage
 
 1. Make sure Python is installed on your computer.
