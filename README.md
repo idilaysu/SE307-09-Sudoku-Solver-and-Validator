@@ -1,4 +1,4 @@
-# Sudoku Solver and Validator 
+# SE307-09-Sudoku-Solver-and-Validator
 
 ## Author
 
