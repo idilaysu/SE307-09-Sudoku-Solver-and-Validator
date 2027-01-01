@@ -2,18 +2,18 @@
 
 ## Author
 
-Name: İdil Aysu
+- Name: İdil Aysu
+  
+- Student Number: 230201069
+  
+- GitHub Username: idilaysu
 
-Student Number: 230201069
+- Course: SE307
 
-GitHub Username: idilaysu
-
-Course: SE307
-
-Topic Code: SE307-09
-
-Project Type: Individual
-
+- Topic Code: SE307-09
+  
+- Project Type: Individual
+  
 ## Project Description
 
 This project is a Sudoku Solver and Validator developed using Python.
